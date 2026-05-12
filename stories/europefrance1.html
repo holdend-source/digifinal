@@ -1,0 +1,100 @@
+<script src="../homepage.js"></script>
+<html>
+<head>
+    <title>The French Revolution</title>
+    <script src="../contrast.js"></script>
+    <link rel="stylesheet" href="../story.css">
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="../text.css">
+    <script defer src="../homepage.js"></script>
+    <script defer src="../navbar.js"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"/>
+</head>
+<body>
+    <div class="topnav">
+        <div class="dropdown-menu" id="dropdown-menu">
+            <a class="continent-btn" title="About" href="../about.html">About</a>
+            <a class="continent-btn" title="Browse Europe" href="../browse.html?continent=europe">Browse Europe</a>
+            <a class="continent-btn" title="Browse Asia" href="../browse.html?continent=asia">Browse Asia</a>
+            <a class="continent-btn" title="Browse Africa" href="../browse.html?continent=africa">Browse Africa</a>
+            <a class="continent-btn" title="Browse North America" href="../browse.html?continent=northamerica">Browse North America</a>
+            <a class="continent-btn" title="Browse South America" href="../browse.html?continent=southamerica">Browse South America</a>
+            <a class="continent-btn" title="Browse Oceania" href="../browse.html?continent=oceania">Browse Oceania</a>     
+        </div>
+        <a href="../index.html" title="Home"><span class="material-symbols-outlined">home</span></a>
+        <a href="#" title="Menu" onclick="toggleMenu(); return false;"><span class="material-symbols-outlined">menu</span></a>
+        <a href="../settings.html" title="Settings" class="split"><span class="material-symbols-outlined">settings</span></a>
+        <a href="../saved.html" title="Saved Stories" class="split"><span class="material-symbols-outlined">bookmark</span></a>
+        <div class="search-container">
+            <form action="#" onsubmit="doSearch(); return false;">
+                <input type="text" placeholder="Search.." name="search">
+                <button type="submit"><span class="material-symbols-outlined">search</span></button>
+            </form>
+        </div>
+    </div>
+
+    <div class="story-header">
+        <h1>The French Revolution</h1>
+        <p class="story-date">France — 1789 to 1799</p>
+    </div>
+
+    <div class="story-hero">
+        <img src="https://res.cloudinary.com/aenetworks/image/upload/c_fill,w_1200,h_630,g_auto/dpr_auto/f_auto/q_auto:eco/v1/french-revolution-gettyimages-1023100594" style="border-radius: 16px;" alt="Story image">
+    </div>
+
+    <div class="story-body">
+        <div class="story-side">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl_vgEkPeIeLCJBi7PsaH2mNrogzJUBtoIw7zv6S3EVvr2vn07ffRq5VJTJoOzbPFfQTMqCcpbd90tXHeZeE6eDBsfjTlyln8RpMkMmHr0VXkRsfdx9M-oBe1VG3rP&s=10&ec=121691717" alt="Side image">
+            <p class="image-caption">Mary Antoinette</p>
+        </div>
+        <div class="story-text">
+            <details open>
+                <summary><h2>Overview</h2></summary>
+                <p>The French Revolution (1789–1799) was a period of far-reaching social and political upheaval that completely overthrew the absolute monarchy in France and established the principles of citizenship and inalienable rights. It was a chaotic "reign of terror" that ultimately paved the way for Napoleon.</p>
+            </details>
+
+            <details>
+                <summary><h2>The Three Estates: A Society Divided</h2></summary>
+                <p>Before 1789, French society was divided into the Ancien Régime, consisting of three "Estates": First Estate: The Clergy (Church). Owned 10% of the land and paid almost no taxes. Second Estate: The Nobility. Held the best government jobs and paid almost no taxes. Third Estate: Everyone else (98% of the population), from wealthy lawyers to starving peasants. They paid all the taxes. By the late 1780s, France was bankrupt from fighting wars (including helping in the American Revolution) and a series of bad harvests left the people hungry. When King Louis XVI tried to raise taxes, the Third Estate rebelled.</p>
+            </details>
+
+            <details>
+                <summary><h2>The Revolution Begins (1789)</h2></summary>
+                <p>On July 14, 1789, a Parisian mob stormed the Bastille, a medieval fortress and prison that symbolized royal tyranny. This event is still celebrated today as "Bastille Day." Shortly after, the National Assembly (the new revolutionary government) issued the Declaration of the Rights of Man and of the Citizen, which proclaimed that "men are born and remain free and equal in rights."</p>
+            </details>
+
+            <details>
+                <summary><h2>The Reign of Terror (1793–1794)</h2></summary>
+                <p>The Revolution turned radical as internal and external threats mounted. King Louis XVI and his wife, Marie Antoinette, were caught trying to flee to Austria. They were executed by guillotine in 1793. Following the King's death, the Committee of Public Safety, led by Maximilien Robespierre, took control. Their goal was to "protect" the revolution by executing anyone suspected of being a "traitor." The Guillotine: Known as the "National Razor," it was considered a more "humane" and "equal" way to die. Casualties: Around 17,000 people were officially executed, and thousands more died in prison or during civil wars. The terror only ended when the revolutionaries turned on Robespierre himself, sending him to the guillotine in 1794.</p>
+            </details>
+
+            <details>
+                <summary><h2>The Rise of Napoleon</h2></summary>
+                <p>After years of instability and a weak government called the Directory, the French people were desperate for order. In 1799, a brilliant young general named Napoleon Bonaparte staged a coup d'état and seized power, eventually crowning himself Emperor.</p>
+            </details>
+        </div>
+    </div>
+
+<div class="story-footer">
+        <button class="share-btn" onclick="toggleSaveStory(currentStoryFile)">
+            <span class="material-symbols-outlined" id="save-icon">bookmark</span>
+            <span id="save-text">Save Story</span>
+        </button>
+
+        <button class="share-btn" onclick="navigator.share ? navigator.share({title: document.title, url: window.location.href}) : alert('Copy this link: ' + window.location.href)">
+            <span class="material-symbols-outlined">share</span>
+            Share with Friends!
+        </button>
+    </div>
+
+    <script>
+        const currentStoryFile = 'stories/europefrance1.html'; 
+        
+        trackVisit(currentStoryFile);
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            updateSaveButtonUI(currentStoryFile);
+        });
+    </script>
+</body>
+</html>

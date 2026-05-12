@@ -1,0 +1,100 @@
+<script src="../homepage.js"></script>
+<html>
+<head>
+    <title>The Battle of Waterloo</title>
+    <script src="../contrast.js"></script>
+    <link rel="stylesheet" href="../story.css">
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="../text.css">
+    <script defer src="../homepage.js"></script>
+    <script defer src="../navbar.js"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"/>
+</head>
+<body>
+    <div class="topnav">
+        <div class="dropdown-menu" id="dropdown-menu">
+            <a class="continent-btn" title="About" href="../about.html">About</a>
+            <a class="continent-btn" title="Browse Europe" href="../browse.html?continent=europe">Browse Europe</a>
+            <a class="continent-btn" title="Browse Asia" href="../browse.html?continent=asia">Browse Asia</a>
+            <a class="continent-btn" title="Browse Africa" href="../browse.html?continent=africa">Browse Africa</a>
+            <a class="continent-btn" title="Browse North America" href="../browse.html?continent=northamerica">Browse North America</a>
+            <a class="continent-btn" title="Browse South America" href="../browse.html?continent=southamerica">Browse South America</a>
+            <a class="continent-btn" title="Browse Oceania" href="../browse.html?continent=oceania">Browse Oceania</a>     
+        </div>
+        <a href="../index.html" title="Home"><span class="material-symbols-outlined">home</span></a>
+        <a href="#" title="Menu" onclick="toggleMenu(); return false;"><span class="material-symbols-outlined">menu</span></a>
+        <a href="../settings.html" title="Settings" class="split"><span class="material-symbols-outlined">settings</span></a>
+        <a href="../saved.html" title="Saved Stories" class="split"><span class="material-symbols-outlined">bookmark</span></a>
+        <div class="search-container">
+            <form action="#" onsubmit="doSearch(); return false;">
+                <input type="text" placeholder="Search.." name="search">
+                <button type="submit"><span class="material-symbols-outlined">search</span></button>
+            </form>
+        </div>
+    </div>
+
+    <div class="story-header">
+        <h1>The Battle of Waterloo</h1>
+        <p class="story-date">Waterloo, Netherlands (Now in Belgium) — 1815</p>
+    </div>
+
+    <div class="story-hero">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Battle_of_Waterloo_1815.PNG/960px-Battle_of_Waterloo_1815.PNG" style="border-radius: 16px;" alt="Story image">
+    </div>
+
+    <div class="story-body">
+        <div class="story-side">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/500px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg" alt="Side image">
+            <p class="image-caption">Napoleon</p>
+        </div>
+        <div class="story-text">
+            <details open>
+                <summary><h2>Overview</h2></summary>
+                <p>The Battle of Waterloo, fought on June 18, 1815, was the climactic final act of the Napoleonic Wars. It marked the end of Napoleon Bonaparte’s reign as Emperor of the French and ushered in decades of relative peace in Europe known as the Pax Britannica.</p>
+            </details>
+
+            <details>
+                <summary><h2>The "Hundred Days" Context</h2></summary>
+                <p>After escaping from exile on the island of Elba, Napoleon returned to France and reclaimed his throne. The European powers (the Seventh Coalition) immediately declared him an outlaw and mobilized their armies. Napoleon’s strategy was to strike quickly and defeat the Allied armies one by one before they could unite.</p>
+            </details>
+
+            <details>
+                <summary><h2>The Combatants</h2></summary>
+                <p>The battle was essentially a three-way struggle between: The French Army: Led by Napoleon (~72,000 men). The Anglo-Allied Army: Led by the Duke of Wellington (~68,000 men—a mix of British, Dutch, and German troops). The Prussian Army: Led by Gebhard Leberecht von Blücher (~50,000 men arriving later in the day).</p>
+            </details>
+
+            <details>
+                <summary><h2>The Battle: A "Close-Run Thing"</h2></summary>
+                <p>Wellington chose a strong defensive position on a ridge near the village of Waterloo, just south of Brussels. He famously hid many of his troops behind the reverse slope of the ridge to protect them from French artillery. 1. The Delay: Napoleon waited until midday to begin the attack, hoping the ground would dry after a heavy rainstorm so his cannons could move more easily. This delay proved fatal, as it gave the Prussians more time to march toward the battlefield. 2. Hougoumont and La Haye Sainte: The fighting centered around two fortified farmhouses. The French launched a massive assault on the chateau of Hougoumont, which Wellington considered the key to his position. The British guards held it all day against overwhelming numbers. 3. The Great Cavalry Charge: Misinterpreting a movement of Allied wounded as a retreat, French Marshal Ney launched a massive cavalry charge. Thousands of French horsemen thundered across the valley, but the Allied infantry formed "squares"—tight formations of bayonets that horses instinctively refuse to charge into. The French cavalry broke against these squares like waves against rocks. 4. The Arrival of the Prussians: By late afternoon, the Prussians began emerging from the woods on Napoleon’s right flank. Napoleon was forced to divert troops to hold them back, weakening his main line. 5. The Final Gamble: The Imperial Guard: In a desperate last move, Napoleon sent in his Old Guard—the elite veterans who had never been defeated. As they marched up the ridge, Wellington’s hidden troops stood up and unleashed a devastating volley of musket fire. The Guard wavered, then broke. For the first time in history, the cry "La Garde recule!" (The Guard is retreating!) rang out across the French lines.</p>
+            </details>
+
+            <details>
+                <summary><h2>The Aftermath and Legacy</h2></summary>
+                <p>The defeat turned into a total rout. Napoleon fled to Paris and later abdicated for the second and final time. He was exiled to the remote island of St. Helena, where he died six years later. Historical Impact: The End of an Era: The Napoleonic age was over. The map of Europe was redrawn at the Congress of Vienna. British Hegemony: The victory established Britain as the world’s dominant superpower for the next century. Surgical Advancement: The massive number of casualties (~50,000 dead or wounded in one day) led to significant, albeit grisly, advancements in battlefield medicine and triage.</p>
+            </details>
+        </div>
+    </div>
+
+<div class="story-footer">
+        <button class="share-btn" onclick="toggleSaveStory(currentStoryFile)">
+            <span class="material-symbols-outlined" id="save-icon">bookmark</span>
+            <span id="save-text">Save Story</span>
+        </button>
+
+        <button class="share-btn" onclick="navigator.share ? navigator.share({title: document.title, url: window.location.href}) : alert('Copy this link: ' + window.location.href)">
+            <span class="material-symbols-outlined">share</span>
+            Share with Friends!
+        </button>
+    </div>
+
+    <script>
+        const currentStoryFile = 'stories/europeengland3.html'; 
+        
+        trackVisit(currentStoryFile);
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            updateSaveButtonUI(currentStoryFile);
+        });
+    </script>
+</body>
+</html>
